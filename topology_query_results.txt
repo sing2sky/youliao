@@ -1,0 +1,203 @@
+Topology Query Results - Query: '独家原料药'
+============================================================
+
+ 1. Similarity: 0.772
+    Supplier: 威海迪素制药有限
+    Content: 新增本品原料药福多司坦的产地：威海迪素制药有限公司...
+
+ 2. Similarity: 0.770
+    Supplier: 增补原料药产地无锡凯利药业有限
+    Content: 增补西咪替丁片制剂中原料药产地：增补原料药产地无锡凯利药业有限公司...
+
+ 3. Similarity: 0.759
+    Supplier: 增补原料药产地常州龙城药业有限
+    Content: 增补西咪替丁片制剂中原料药产地：增补原料药产地常州龙城药业有限公司...
+
+ 4. Similarity: 0.759
+    Supplier: 中化帝斯曼制药（淄博）有限
+    Content: 新增头孢克洛缓释胶囊制剂的原料药产地：中化帝斯曼制药（淄博）有限公司。备案无异议...
+
+ 5. Similarity: 0.752
+    Supplier: 辛伐他汀片
+    Content: 增加辛伐他汀片原料药产地...
+
+ 6. Similarity: 0.742
+    Supplier: 太仓制药
+    Content: 新增原料药吲哚美辛的产地：太仓制药厂。...
+
+ 7. Similarity: 0.742
+    Supplier: 增补原料药产地浙江奥托康制药集团股份有限
+    Content: 增补琥乙红霉素片制剂中原料药产地：增补原料药产地浙江奥托康制药集团股份有限公司...
+
+ 8. Similarity: 0.739
+    Supplier: Unknown
+    Content: 原料药生产备案...
+
+ 9. Similarity: 0.737
+    Supplier: 新增阿奇霉素原料药生产商上海现代制药海门有限
+    Content: 新增国内生产药品制剂的原料药产地：新增阿奇霉素原料药生产商上海现代制药海门有限公司。备案无异议...
+
+10. Similarity: 0.737
+    Supplier: 新增阿奇霉素原料药生产商上海现代制药海门有限
+    Content: 新增国内生产药品制剂的原料药产地：新增阿奇霉素原料药生产商上海现代制药海门有限公司。备案无异议...
+
+11. Similarity: 0.734
+    Supplier: 太仓制药
+    Content: 新增本品的原料药吲哚美辛的产地：太仓制药厂。已备案。...
+
+12. Similarity: 0.733
+    Supplier: 河南全宇制药股份有限
+    Content: 新增本品原料药氯唑沙宗的产地：河南全宇制药股份有限公司。...
+
+13. Similarity: 0.733
+    Supplier: 天方药业有限
+    Content: 增加国内生产药品制剂曲克芦丁注射液的原料药产地：天方药业有限公司...
+
+14. Similarity: 0.731
+    Supplier: 江苏九阳生物制药有限
+    Content: 新增本品原料药环孢素的产地：江苏九阳生物制药有限公司。...
+
+15. Similarity: 0.731
+    Supplier: 浙江昂利康制药有限
+    Content: 新增头孢克洛缓释胶囊原料药产地：浙江昂利康制药有限公司。备案无异议...
+
+16. Similarity: 0.726
+    Supplier: 药品制剂中所用
+    Content: 增加药品制剂中所用原料药格列本脲的产地:Cadila Pharmaceuticals Limited...
+
+17. Similarity: 0.726
+    Supplier: 安丘市鲁安药业有限责任
+    Content: 新增原料药对乙酰氨基酚的供应商：安丘市鲁安药业有限责任公司...
+
+18. Similarity: 0.724
+    Supplier: 供应商石药集团欧意药业有限
+    Content: 吲哚美辛胶囊（25mg）原料药吲哚美辛新增供应商石药集团欧意药业有限公司。...
+
+19. Similarity: 0.724
+    Supplier: 中化帝斯曼制药（淄博）有限
+    Content: 增加本品原料药头孢克洛的产地：中化帝斯曼制药（淄博）有限公司。已备案。...
+
+20. Similarity: 0.722
+    Supplier: 原料药他唑巴坦的供应商“联邦制药（内蒙古）有限
+    Content: 本品新增原料药他唑巴坦的供应商“联邦制药（内蒙古）有限公司”。...
+
+21. Similarity: 0.719
+    Supplier: 头孢拉定原料药生产商华北制药股份有限
+    Content: 新增头孢拉定原料药生产商华北制药股份有限公司。...
+
+22. Similarity: 0.719
+    Supplier: 无锡福祈制药有限
+    Content: 新增吗替麦考酚酯片的原料药产地：无锡福祈制药有限公司。已备案。...
+
+23. Similarity: 0.717
+    Supplier: 河北冀衡药业股份有限
+    Content: 新增原料药对乙酰氨基酚的供应商：河北冀衡药业股份有限公司...
+
+24. Similarity: 0.716
+    Supplier: 药品制剂的
+    Content: 增加药品制剂的原料药格列本脲产地Cadila Pharmaceuticals Limited...
+
+25. Similarity: 0.716
+    Supplier: 中化帝斯曼制药（淄博）有限
+    Content: 增加原料药头孢克洛产地：中化帝斯曼制药（淄博）有限公司。已备案。...
+
+26. Similarity: 0.716
+    Supplier: 赤峰艾克制药科技股份有限
+    Content: 增加本品原料药氢溴酸右美沙芬的产地：赤峰艾克制药科技股份有限公司...
+
+27. Similarity: 0.715
+    Supplier: Unknown
+    Content: 变更格列齐特原料药的生产工艺...
+
+28. Similarity: 0.714
+    Supplier: 安丘市鲁安药业有限责任
+    Content: 新增原料药对乙酰氨基酚供应商：安丘市鲁安药业有限责任公司。...
+
+29. Similarity: 0.714
+    Supplier: Unknown
+    Content: 1.改变国内生产药品制剂的原料药产地...
+
+30. Similarity: 0.712
+    Supplier: 一个原料药
+    Content: 新增一个原料药供应商...
+
+31. Similarity: 0.712
+    Supplier: 天方药业有限
+    Content: 增加非那雄胺片（1mg）原料药供应商：天方药业有限公司。...
+
+32. Similarity: 0.711
+    Supplier: 制剂所用原料药的
+    Content: 新增制剂所用原料药的供应商：Vasudha?Pharma?Chem?Limited...
+
+33. Similarity: 0.710
+    Supplier: 华北制药河北华民药业有限责任
+    Content: 增加本品原料药头孢拉定的来源：华北制药河北华民药业有限责任公司。备案无异议...
+
+34. Similarity: 0.709
+    Supplier: 浙江昂利康制药股份有限
+    Content: 本品新增加制剂所用原料药头孢克洛供应商：浙江昂利康制药股份有限公司（登记号：Y20190007323，状态A）...
+
+35. Similarity: 0.708
+    Supplier: 原料药“对乙酰氨基酚”的供应商“葫芦岛市博发药业有限
+    Content: 本品新增原料药“对乙酰氨基酚”的供应商“葫芦岛市博发药业有限公司”。...
+
+36. Similarity: 0.707
+    Supplier: 石药集团欧意药业有限
+    Content: 新增一家原料药吲哚美辛的产地：石药集团欧意药业有限公司。已备案。...
+
+37. Similarity: 0.707
+    Supplier: 绍兴民生医药股份有限
+    Content: 新增原料呋喃唑酮供应商：绍兴民生医药股份有限公司。...
+
+38. Similarity: 0.707
+    Supplier: 齐鲁安替制药有限
+    Content: 新增本品原料药头孢克肟的产地：齐鲁安替制药有限公司。已备案。...
+
+39. Similarity: 0.707
+    Supplier: 齐鲁安替制药有限
+    Content: 新增本品原料药头孢克肟的产地：齐鲁安替制药有限公司。已备案。...
+
+40. Similarity: 0.707
+    Supplier: 齐鲁安替制药有限
+    Content: 新增本品原料药头孢克肟的产地：齐鲁安替制药有限公司。已备案。...
+
+41. Similarity: 0.706
+    Supplier: 头孢克肟）的供应商（齐鲁安替制药股份有限
+    Content: 增加头孢克肟片药品原料药（原料名称：头孢克肟）的供应商（齐鲁安替制药股份有限公司）...
+
+42. Similarity: 0.706
+    Supplier: Unknown
+    Content: 申请改变该制剂的药品原料药产地...
+
+43. Similarity: 0.704
+    Supplier: 产品奥美拉唑肠溶胶囊所用原料药奥美拉唑的供应商-桂林华信制药有限
+    Content: 增加产品奥美拉唑肠溶胶囊所用原料药奥美拉唑的供应商-桂林华信制药有限公司...
+
+44. Similarity: 0.704
+    Supplier: 上海新亚药业有限
+    Content: 改变注射用头孢拉定国内生产药品制剂的原料药生产地。增加：上海新亚药业有限公司...
+
+45. Similarity: 0.703
+    Supplier: 商丘市龙兴制药有限
+    Content: 增加乙酰螺旋霉素片原料药产地：商丘市龙兴制药有限公司。...
+
+46. Similarity: 0.703
+    Supplier: 黄石世星药业有限责任
+    Content: 新增本品原料药阿奇霉素的产地：黄石世星药业有限责任公司。...
+
+47. Similarity: 0.702
+    Supplier: 葛根素原料药的
+    Content: 增加葛根素原料药的厂家：瑞阳制药有限公司。...
+
+48. Similarity: 0.701
+    Supplier: 江苏恩华药业股份有限
+    Content: 新增本品原料药酮康唑的产地：江苏恩华药业股份有限公司。...
+
+49. Similarity: 0.701
+    Supplier: 原料药生产
+    Content: 按照补充申请内容“34.改变国内生产药品制剂的原料药产地”对诺氟沙星胶囊、人工牛黄甲硝唑胶囊、盐酸小檗碱片、氨咖黄敏胶囊四个药品制剂新增原料药生产厂备案。本次申报具体品种原料药增加信息如下：1、诺氟沙...
+
+50. Similarity: 0.700
+    Supplier: 华北制药华胜有限
+    Content: 新增本品原料药环孢素的产地：华北制药华胜有限公司（登记号Y20190004302）。...
+
